@@ -7,6 +7,8 @@
 
 **A key that can change, with a commitment made before it had to.**
 
+**Needs:** Node.js 22+ or a browser. No network of its own and no money; a Nostr key signs the events, and the caller fetches and publishes them over relays.
+
 Two regular kinds. `1360` is a pre-commitment: the identity names one
 migration key, in advance and in public, so a thief who steals today's key
 cannot also invent the move. `1361` is the migration: the migration key

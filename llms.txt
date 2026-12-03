@@ -6,6 +6,8 @@
 > and a consenting successor, so a client can tell a real handover from a
 > hijack.
 
+Needs: Node.js 22+ or a browser. No network of its own and no money; a Nostr key signs the events, and the caller fetches and publishes them over relays.
+
 For wallets and clients that need to decide, automatically or with a
 prompt, whether to follow a Nostr identity to a new key. The identity
 pre-commits to one migration key in advance (kind 1360); when the move
